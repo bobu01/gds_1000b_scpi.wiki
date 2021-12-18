@@ -13,4 +13,4 @@ Data blocks above start with b'#'.  Then there's an ASCII number.  That number i
 3. get the block length digits.  byte to string to integer.  This is a count of bytes in the coming block.  Usually it is 50k-100k. integer divide the byte length by the bytes per data element.
 4. get the data block elements.  Stop at end of the specified length.
 
-Binary data over serial is always a bit strange, since EOF character might be found inside the byte block.  There are better formats for sending binary over an ASCII channel.
+Binary data over serial is always a bit strange, since EOF character might be found inside the byte block.  There are better formats for sending binary as an ASCII stream.  (GW Instek could have used base64 or even xmodem for this!)
