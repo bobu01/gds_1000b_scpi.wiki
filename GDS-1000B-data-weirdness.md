@@ -1,4 +1,4 @@
-The GDS-1000B is a bit odd and inconsistent.  The programming manual doesn't explain some things.  These have to be discovered by trial and error.
+Data out of the GDS-1000B is a bit odd and inconsistent.  The programming manual doesn't explain some things.  These have to be discovered by trial and error.
 
 ### RLE pixel run length:
 The data is in 16 bit integer format.  These are **unisgned** and **little-endian**.  The project started with big-endian, but the RLE pixel count was much too big for a 800x480 screen.  Using little-endian conversion to integer fixed the RLE pixel count issue.
