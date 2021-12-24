@@ -9,4 +9,4 @@ Every option in serial.Serial() was tried.  No combination of port config or han
 2. close the port, open the port, wait 1-2 seconds, send the query, get the response, close the port.  This works, but it's a bit slow.
 3. Send the query characters very slowly, at typing speed.  Baudrate is meaningless in the USB to serial interface.  Single characters are sent with a 200ms time delay.  Fortunately, most queries are less than 10 characters.
 
-This project uses method #3. Problems appear to be inside the USB port of the instrument.  This work around seems reliable.
+This project uses method #3. Problems appear to be inside the USB port of the instrument.  This work around seems reliable. The slow characters are only for the command part sent to the oscilloscope.  Data from the scope runs at full speed without any issues seen.
